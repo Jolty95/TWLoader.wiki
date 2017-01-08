@@ -3,4 +3,4 @@
 [Options and usage](https://github.com/Jolty95/TWLoader/wiki/Options-and-usage)  
 ****
 [FAQ](https://github.com/Jolty95/TWLoader/wiki/FAQ)  
-[Credits](https://github.com/Jolty95/wiki/Credits)  
+[Credits](https://github.com/Jolty95/TWLoader/wiki/Credits)  
