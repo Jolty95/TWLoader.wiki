@@ -7,7 +7,7 @@
 
 ---
  
-**Rom loading from SD card**
+### **Rom loading from SD card**
 
 If you want to load roms from SD follow this steps:
   * Put every `.nds` file on `SD:\roms\nds\` folder.  
@@ -19,7 +19,7 @@ If you want to load roms from SD follow this steps:
 
 ---
  
-**Rom loading from flashcard/Slot-1**
+### **Rom loading from flashcard/Slot-1**
 
 If you want to load roms from SD follow this steps:
   1. Download a pack for your flashcard:
