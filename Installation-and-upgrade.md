@@ -1,8 +1,8 @@
 # Installing
 
-**If this is your first time, follow this *[link](https://github.com/Jolty95/TWLoader/wiki/Installation-and-upgrade#Installing from scratch)* to start using TWLoader from scratch.**
+**If this is your first time, follow this *[link](https://github.com/Jolty95/TWLoader/wiki/Installation-and-upgrade#1-installing-from-scratch)* to start using TWLoader from scratch.**
 
-**If you want to upgrade, please follow this *[link](https://github.com/Jolty95/TWLoader/wiki/Installation-and-upgrade#Upgrade existing TWLoader)* instead.**
+**If you want to upgrade, please follow this *[link](https://github.com/Jolty95/TWLoader/wiki/Installation-and-upgrade#2-upgrade-existing-twloader)* instead.**
 
 ---
 
@@ -44,5 +44,5 @@ If you configure TWLoader to auto download at start up, just turn WiFi on before
 
 ### 2.2 Using a CIA
 
-If you don't want to use TWLoader to auto update itself, you can download the 7z from [Installing from scratch] (https://github.com/Jolty95/TWLoader/wiki/Installation-and-upgrade#Installing from scratch) and install `TWLoader.cia` and `sdroot\_nds\twloader\cia\TWLoader - TWLNAND side.cia`. Your configuration and roms will also be save.
+If you don't want to use TWLoader to auto update itself, you can download the 7z from [Installing from scratch] (https://github.com/Jolty95/TWLoader/wiki/Installation-and-upgrade#1-installing-from-scratch) and install `TWLoader.cia` and `sdroot\_nds\twloader\cia\TWLoader - TWLNAND side.cia`. Your configuration and roms will also be save.
 
