@@ -20,7 +20,7 @@ _Before continue reading, only modern CFW like Luma3DS works with TWLoader. Plea
 1. :warning: **__(IMPORTANT!!)__**  _This step is required. An error screen will appear if this isn't installed._ :warning:  
 Install `TWLoader - TWLNAND side.cia` that's in `SD:\_nds\twloader\cia\` to SysNAND (also to EmuNAND, if you have EmuNAND).
 1. Install `SD:\TWLoader.cia` to the NAND your are using (SysNAND or EmuNAND)
-1. _(Optional)_ Run roms from your Slot-1 flashcard. Click [here](https://github.com/Jolty95/TWLoader/wiki/Rom-loading-from-flashcard).  
+1. _(Optional)_ Run roms from your Slot-1 flashcard. Click [here](https://github.com/Jolty95/TWLoader/wiki/Rom-loading#rom-loading-from-flashcardslot-1).  
 1. _(Optional)_ If you want background music, you can download from [here](https://www.dropbox.com/sh/1aou7lzdqc77ut9/AAAcTtDz0qWIuvZM1qho5b7Ra?dl=0) or use your own. Music must be 44khz, and 1 minute. Put `music.wav` at `SD:\_nds\twloader\`
 1. _(Optional) TWLoader auto download boxart from the Intenet._ If you want to use your custom boxart, follow this steps:
   * Create (or download) your `.png` file that's `128x115`.
