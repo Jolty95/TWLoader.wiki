@@ -25,7 +25,7 @@ Here you can modify the settings of the graphic environment.
   * **Color:** you can choose between **19** background color. This color is for the top screen, circle dot and choose box border.
   * **Menu color:** you can choose between **17** background color for the bottom screen _(and top is top border is on)_
   *  **Show filename:** filename of `.nds` roms will appear. 
-  *  **Game location switcher: ** the **`R button`** switches the game location between the SD Card and the flashcard.
+  *  **Game location switcher:** the **`R button`** switches the game location between the SD Card and the flashcard.
   *  **Top border**: is the border surrounding the top background.
   *  **Game counter**: it show the number of total roms and position.
   *  **Custom bottom image**: load a custom bottom image for the game menu.
