@@ -6,7 +6,9 @@
 **If you have a problem with TWLoader, follow this _[link](https://github.com/Jolty95/TWLoader/wiki/FAQ)_ instead.**
 
 ---
- 
+ ⚠️ **_RETAIL ROM LOADING FROM SD CARD IS NOT FULLY COMPATIBLE YET. CHECK [THIS](https://docs.google.com/spreadsheets/d/1M7MxYQzVhb4604esdvo57a7crSvbGzFIdotLW0bm0Co/edit#gid=0)  LIST TO SEE WHICH RETAIL ROMS IS COMPATIBLE_** ⚠️ 
+---
+
 ### **Rom loading from SD card**
 
 If you want to load roms from SD follow this steps:
