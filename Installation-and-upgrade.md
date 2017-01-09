@@ -25,7 +25,7 @@ Install `TWLoader - TWLNAND side.cia` that's in `SD:\_nds\twloader\cia\` to SysN
 1. _(Optional) TWLoader auto download boxart from the Intenet._ If you want to use your custom boxart, follow this steps:
   * Create (or download) your `.png` file that's `128x115`.
   * Name the `.png` file to the same filename as the game, but with `.png` added to the end. (ex. your rom is name `game.nds`, boxart will be `game.nds.png`)
-  * Save it to `SD:\_nds\twloader\boxart\` for roms from `SD:\roms\nds\`, or `SD:\_nds\twloader\boxart\flashcard` for games on the Slot-1 flashcard. (ex. if your rom is `SD:\roms\nds\game.png`, boxart will be in `SD:\_nds\twloader\boxart\game.nds.png`)
+  * Save it to `SD:\_nds\twloader\boxart\` for roms from `SD:\roms\nds\`, or `SD:\_nds\twloader\boxart\flashcard` for games on the Slot-1 flashcard. (ex. if your rom is `SD:\roms\flashcard\nds\game.ini`, boxart will be in `SD:\_nds\twloader\boxart\flashcard\game.ini.png`)
 1. Now that everything is set up, open TWLoader from the HOME menu. If you follow every step from this guide, TWLoader will open with all your roms, your background music and your boxart.
 
 _Note background sound music only will work if you dump your DSP Firm, if not, a icon will show telling you DSP Firm file isn't found_
