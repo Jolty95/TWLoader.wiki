@@ -1,4 +1,4 @@
-# Installing
+# Installing and upgrade TWLoader
 
 **If this is your first time, follow this *[link](https://github.com/Jolty95/TWLoader/wiki/Installation-and-upgrade#1-installing-from-scratch)* to start using TWLoader from scratch.**
 
