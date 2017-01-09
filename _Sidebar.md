@@ -1,5 +1,5 @@
 ![Logo](https://raw.githubusercontent.com/wiki/Jolty95/TWLoader/images/logo.png)  
-[Installation](https://github.com/Jolty95/TWLoader/wiki/Installation-and-upgrade)  
+[Installation and upgrade](https://github.com/Jolty95/TWLoader/wiki/Installation-and-upgrade)  
 [Options and usage](https://github.com/Jolty95/TWLoader/wiki/Options-and-usage)  
 ****
 [FAQ](https://github.com/Jolty95/TWLoader/wiki/FAQ)  
