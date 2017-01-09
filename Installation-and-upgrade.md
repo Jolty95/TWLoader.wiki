@@ -10,7 +10,7 @@
 
 _Before continue reading, only modern CFW like Luma3DS works with TWLoader. Please, do not use on old CFW. They won't work!_ 
 
-1. First download TWLoader.7z from the latest release [here](https://github.com/Robz8/TWLoader/releases/download/v2.2.2/TWLoader.7z)
+1. First download TWLoader.7z from the latest release [here](https://github.com/Robz8/TWLoader/releases/download/v2.2.3/TWLoader.7z)
 1. Extract the files to a folder and move `TWLoader.cia` to `SD:\TWLoader.cia`
 
     ![7z content](https://raw.githubusercontent.com/wiki/Jolty95/TWLoader/images/7z.png)
