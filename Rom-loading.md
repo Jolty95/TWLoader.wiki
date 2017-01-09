@@ -45,7 +45,7 @@ If you want to load roms from SD follow this steps:
   * _(Optional) TWLoader auto download boxart from the Intenet._ If you want to use your custom boxart, follow this steps:
     * Create (or download) your `.png` file that's `128x115`.
     * Name the `.png` file to the same filename as the game, but with `.png` added to the end. (ex. your rom is name `game.nds`, boxart will be `game.nds.png`)
-    * Save it to `SD:\_nds\twloader\boxart\flashcard\` for games on the Slot-1 flashcard. (ex. if your rom is `SD:\roms\flashcard\game.png`, boxart will be in `SD:\_nds\twloader\boxart\flashcard\game.nds.png`)
+    * Save it to `SD:\_nds\twloader\boxart\flashcard\` for games on the Slot-1 flashcard. (ex. if your rom is `SD:\roms\flashcard\nds\game.ini`, boxart will be in `SD:\_nds\twloader\boxart\flashcard\game.ini.png`)
 
 ***
 *To launch your game on the flashcard:*
